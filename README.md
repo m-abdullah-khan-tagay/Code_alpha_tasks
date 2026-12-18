@@ -1,2 +1,2 @@
-# User-Authenticator
-Built a Simple User authenticator using C++
+# GPA-Calculator
+Built a Simple GPA Calculator using C++
